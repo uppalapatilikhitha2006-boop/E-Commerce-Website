@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopKart E-Commerce</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+    <nav class="navbar">
+
+      <h1 class="logo">ShopKart</h1>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#deals">Deals</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <!-- HOME -->
+
+  <section class="home" id="home">
+
+    <div class="home-content">
+      <h2>Welcome To ShopKart</h2>
+      <p>Best Online Shopping Website</p>
+
+      <button onclick="showAllProducts()">
+        Shop Now
+      </button>
+    </div>
+
+  </section>
+
+  <!-- CATEGORIES -->
+
+  <section class="categories" id="categories">
+
+    <h2>Shop By Categories</h2>
+
+    <div class="category-container">
+
+      <!-- ELECTRONICS -->
+
+      <div class="category-card"
+           onclick="filterProducts('electronics')">
+
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1000">
+
+        <h3>Electronics</h3>
+
+      </div>
+
+      <!-- FASHION -->
+
+      <div class="category-card"
+           onclick="filterProducts('fashion')">
+
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1000">
+
+        <h3>Fashion</h3>
+
+      </div>
+
+      <!-- FURNITURE -->
+
+      <div class="category-card"
+           onclick="filterProducts('furniture')">
+
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1000">
+
+        <h3>Furniture</h3>
+
+      </div>
+
+      <!-- BEAUTY -->
+
+      <div class="category-card"
+           onclick="filterProducts('beauty')">
+
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1000">
+
+        <h3>Beauty</h3>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PRODUCTS -->
+
+  <section class="products" id="products">
+
+    <h2>Products</h2>
+
+    <button class="show-all-btn"
+            onclick="showAllProducts()">
+
+      Show All Products
+
+    </button>
+
+    <div class="product-container">
+
+      <!-- ELECTRONICS PRODUCTS -->
+
+      <div class="product-card electronics">
+
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1000">
+
+        <h3>Smart Phone</h3>
+
+        <p>$499</p>
+
+        <button class="cart-btn">
+          Add To Cart
+        </button>
+
+      </div>
+
+      <div class="product-card electronics">
+
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1000">
+
+        <h3>Headphones</h3>
+
+        <p>$79</p>
+
+        <button class="cart-btn">
+          Add To Cart
+        </button>
+
+      </div>
+
+      <!-- FASHION PRODUCTS -->
+
+      <div class="product-card fashion">
+
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1000">
+
+        <h3>T-Shirt</h3>
+
+        <p>$29</p>
+
+        <button class="cart-btn">
+          Add To Cart
+        </button>
+
+      </div>
+
+      <div class="product-card fashion">
+
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=1000">
+
+        <h3>Women Jacket</h3>
+
+        <p>$85</p>
+
+        <button class="cart-btn">
+          Add To Cart
+        </button>
+
+      </div>
+
+      <!-- FURNITURE PRODUCTS -->
+
+      <div class="product-card furniture">
+
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1000">
+
+        <h3>Modern Sofa</h3>
+
+        <p>$320</p>
+
+        <button class="cart-btn">
+          Add To Cart
+        </button>
+
+      </div>
+
+      <div class="product-card furniture">
+
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1000">
+
+        <h3>Wooden Chair</h3>
+
+        <p>$120</p>
+
+        <button class="cart-btn">
+          Add To Cart
+        </button>
+
+      </div>
+
+      <!-- BEAUTY PRODUCTS -->
+
+      <div class="product-card beauty">
+
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1000">
+
+        <h3>Lipstick</h3>
+
+        <p>$15</p>
+
+        <button class="cart-btn">
+          Add To Cart
+        </button>
+
+      </div>
+
+      <div class="product-card beauty">
+
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=1000">
+
+        <h3>Perfume</h3>
+
+        <p>$45</p>
+
+        <button class="cart-btn">
+          Add To Cart
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- DEALS -->
+
+  <section class="deals" id="deals">
+
+    <h2>Today's Deals 🔥</h2>
+
+    <div class="deal-container">
+
+      <div class="deal-card">
+        <h3>50% OFF</h3>
+        <p>On Electronics</p>
+      </div>
+
+      <div class="deal-card">
+        <h3>Buy 1 Get 1</h3>
+        <p>Fashion Sale</p>
+      </div>
+
+      <div class="deal-card">
+        <h3>30% OFF</h3>
+        <p>Furniture Sale</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+
+  <section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+
+      <input type="text"
+             placeholder="Enter Your Name"
+             required>
+
+      <input type="email"
+             placeholder="Enter Your Email"
+             required>
+
+      <textarea rows="5"
+                placeholder="Enter Message"></textarea>
+
+      <button type="submit">
+        Send Message
+      </button>
+
+    </form>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>© 2026 ShopKart | All Rights Reserved</p>
+
+  </footer>
+
+  <script src="javascript.js"></script>
+
+</body>
+</html>
